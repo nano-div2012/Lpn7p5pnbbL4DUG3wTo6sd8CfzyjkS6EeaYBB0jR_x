@@ -1,6 +1,10 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "TEMPEK",
+  "packageName": "com.web2apk.tempek1lt4",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "file_manager",
+    "wake_lock"
+  ]
 }
